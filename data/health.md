@@ -1,6 +1,6 @@
-Data: **fresh** (newest published day 2026-11-26, 1 days before 2026-11-27; 0 days waiting)
+Data: **fresh** (newest published day 2026-11-27, 1 days before 2026-11-28; 29 days waiting)
 
-Model: **ok** after 2026-11-26
+Model: **ok** after 2026-11-27
 
 - no retraining signal
 
