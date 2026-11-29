@@ -6,7 +6,7 @@
    "region": "baltic",
    "start": "2026-10-30T06:15:00+00:00",
    "end": "2026-10-30T07:00:00+00:00",
-   "cell_windows": 5,
+   "cell_windows": 6,
    "area": {
     "lat_min": 53.0,
     "lat_max": 55.0,
@@ -18,26 +18,12 @@
   },
   {
    "region": "baltic",
-   "start": "2026-10-30T07:30:00+00:00",
-   "end": "2026-10-30T08:45:00+00:00",
-   "cell_windows": 11,
+   "start": "2026-10-30T05:45:00+00:00",
+   "end": "2026-10-30T10:00:00+00:00",
+   "cell_windows": 55,
    "area": {
     "lat_min": 53.0,
-    "lat_max": 55.0,
-    "lon_min": 18.0,
-    "lon_max": 23.0
-   },
-   "source": null,
-   "confidence": "low"
-  },
-  {
-   "region": "baltic",
-   "start": "2026-10-30T11:15:00+00:00",
-   "end": "2026-10-30T13:30:00+00:00",
-   "cell_windows": 32,
-   "area": {
-    "lat_min": 53.0,
-    "lat_max": 56.0,
+    "lat_max": 57.0,
     "lon_min": 18.0,
     "lon_max": 24.0
    },
@@ -46,23 +32,23 @@
   },
   {
    "region": "baltic",
-   "start": "2026-10-30T14:45:00+00:00",
-   "end": "2026-10-30T15:00:00+00:00",
-   "cell_windows": 3,
+   "start": "2026-10-30T11:00:00+00:00",
+   "end": "2026-10-30T14:00:00+00:00",
+   "cell_windows": 59,
    "area": {
     "lat_min": 53.0,
-    "lat_max": 55.0,
+    "lat_max": 57.0,
     "lon_min": 18.0,
-    "lon_max": 20.0
+    "lon_max": 26.0
    },
    "source": null,
    "confidence": "low"
   },
   {
    "region": "baltic",
-   "start": "2026-10-30T17:00:00+00:00",
-   "end": "2026-10-30T19:00:00+00:00",
-   "cell_windows": 13,
+   "start": "2026-10-30T14:15:00+00:00",
+   "end": "2026-10-30T15:00:00+00:00",
+   "cell_windows": 6,
    "area": {
     "lat_min": 53.0,
     "lat_max": 55.0,
@@ -76,7 +62,7 @@
    "region": "baltic",
    "start": "2026-10-30T15:15:00+00:00",
    "end": "2026-10-30T16:45:00+00:00",
-   "cell_windows": 6,
+   "cell_windows": 10,
    "area": {
     "lat_min": 53.0,
     "lat_max": 55.0,
@@ -88,53 +74,53 @@
   },
   {
    "region": "baltic",
-   "start": "2026-10-30T08:00:00+00:00",
-   "end": "2026-10-30T09:00:00+00:00",
-   "cell_windows": 8,
-   "area": {
-    "lat_min": 53.0,
-    "lat_max": 56.0,
-    "lon_min": 21.0,
-    "lon_max": 24.0
-   },
-   "source": null,
-   "confidence": "low"
-  },
-  {
-   "region": "baltic",
-   "start": "2026-10-30T14:30:00+00:00",
-   "end": "2026-10-30T17:00:00+00:00",
-   "cell_windows": 26,
-   "area": {
-    "lat_min": 53.0,
-    "lat_max": 56.0,
-    "lon_min": 21.0,
-    "lon_max": 24.0
-   },
-   "source": null,
-   "confidence": "low"
-  },
-  {
-   "region": "baltic",
-   "start": "2026-10-30T05:45:00+00:00",
-   "end": "2026-10-30T07:00:00+00:00",
-   "cell_windows": 9,
-   "area": {
-    "lat_min": 53.0,
-    "lat_max": 56.0,
-    "lon_min": 22.0,
-    "lon_max": 24.0
-   },
-   "source": null,
-   "confidence": "low"
-  },
-  {
-   "region": "baltic",
-   "start": "2026-10-30T17:15:00+00:00",
+   "start": "2026-10-30T17:00:00+00:00",
    "end": "2026-10-30T19:30:00+00:00",
    "cell_windows": 17,
    "area": {
     "lat_min": 53.0,
+    "lat_max": 55.0,
+    "lon_min": 18.0,
+    "lon_max": 20.0
+   },
+   "source": null,
+   "confidence": "low"
+  },
+  {
+   "region": "baltic",
+   "start": "2026-10-30T10:00:00+00:00",
+   "end": "2026-10-30T11:00:00+00:00",
+   "cell_windows": 6,
+   "area": {
+    "lat_min": 53.0,
+    "lat_max": 55.0,
+    "lon_min": 18.0,
+    "lon_max": 21.0
+   },
+   "source": null,
+   "confidence": "low"
+  },
+  {
+   "region": "baltic",
+   "start": "2026-10-30T13:45:00+00:00",
+   "end": "2026-10-30T20:00:00+00:00",
+   "cell_windows": 84,
+   "area": {
+    "lat_min": 53.0,
+    "lat_max": 57.0,
+    "lon_min": 18.0,
+    "lon_max": 26.0
+   },
+   "source": null,
+   "confidence": "low"
+  },
+  {
+   "region": "baltic",
+   "start": "2026-10-30T09:30:00+00:00",
+   "end": "2026-10-30T10:45:00+00:00",
+   "cell_windows": 7,
+   "area": {
+    "lat_min": 54.0,
     "lat_max": 56.0,
     "lon_min": 22.0,
     "lon_max": 25.0
@@ -144,42 +130,84 @@
   },
   {
    "region": "baltic",
-   "start": "2026-10-30T10:15:00+00:00",
-   "end": "2026-10-30T11:00:00+00:00",
+   "start": "2026-10-30T12:45:00+00:00",
+   "end": "2026-10-30T13:15:00+00:00",
    "cell_windows": 3,
    "area": {
     "lat_min": 54.0,
     "lat_max": 55.0,
-    "lon_min": 18.0,
-    "lon_max": 19.0
+    "lon_min": 25.0,
+    "lon_max": 28.0
    },
    "source": null,
    "confidence": "low"
   },
   {
    "region": "baltic",
-   "start": "2026-10-30T09:45:00+00:00",
-   "end": "2026-10-30T10:45:00+00:00",
-   "cell_windows": 4,
+   "start": "2026-10-30T05:45:00+00:00",
+   "end": "2026-10-30T06:30:00+00:00",
+   "cell_windows": 5,
    "area": {
-    "lat_min": 54.0,
-    "lat_max": 56.0,
-    "lon_min": 22.0,
-    "lon_max": 24.0
+    "lat_min": 56.0,
+    "lat_max": 57.0,
+    "lon_min": 18.0,
+    "lon_max": 21.0
    },
    "source": null,
    "confidence": "low"
   },
   {
    "region": "baltic",
-   "start": "2026-10-30T14:15:00+00:00",
-   "end": "2026-10-30T14:30:00+00:00",
+   "start": "2026-10-30T17:00:00+00:00",
+   "end": "2026-10-30T17:30:00+00:00",
    "cell_windows": 3,
    "area": {
     "lat_min": 56.0,
     "lat_max": 57.0,
-    "lon_min": 20.0,
-    "lon_max": 23.0
+    "lon_min": 18.0,
+    "lon_max": 20.0
+   },
+   "source": null,
+   "confidence": "low"
+  },
+  {
+   "region": "baltic",
+   "start": "2026-10-30T22:30:00+00:00",
+   "end": "2026-10-30T23:00:00+00:00",
+   "cell_windows": 3,
+   "area": {
+    "lat_min": 56.0,
+    "lat_max": 59.0,
+    "lon_min": 18.0,
+    "lon_max": 19.0
+   },
+   "source": null,
+   "confidence": "too_uncertain"
+  },
+  {
+   "region": "baltic",
+   "start": "2026-10-30T15:15:00+00:00",
+   "end": "2026-10-30T16:00:00+00:00",
+   "cell_windows": 6,
+   "area": {
+    "lat_min": 56.0,
+    "lat_max": 58.0,
+    "lon_min": 18.0,
+    "lon_max": 22.0
+   },
+   "source": null,
+   "confidence": "low"
+  },
+  {
+   "region": "baltic",
+   "start": "2026-10-30T17:45:00+00:00",
+   "end": "2026-10-30T18:15:00+00:00",
+   "cell_windows": 3,
+   "area": {
+    "lat_min": 56.0,
+    "lat_max": 58.0,
+    "lon_min": 23.0,
+    "lon_max": 24.0
    },
    "source": null,
    "confidence": "low"
@@ -188,10 +216,24 @@
    "region": "baltic",
    "start": "2026-10-30T19:15:00+00:00",
    "end": "2026-10-30T21:15:00+00:00",
-   "cell_windows": 28,
+   "cell_windows": 46,
    "area": {
     "lat_min": 57.0,
     "lat_max": 61.0,
+    "lon_min": 18.0,
+    "lon_max": 26.0
+   },
+   "source": null,
+   "confidence": "low"
+  },
+  {
+   "region": "baltic",
+   "start": "2026-10-30T05:00:00+00:00",
+   "end": "2026-10-30T06:15:00+00:00",
+   "cell_windows": 10,
+   "area": {
+    "lat_min": 58.0,
+    "lat_max": 60.0,
     "lon_min": 18.0,
     "lon_max": 25.0
    },
@@ -200,13 +242,13 @@
   },
   {
    "region": "baltic",
-   "start": "2026-10-30T12:00:00+00:00",
-   "end": "2026-10-30T13:15:00+00:00",
-   "cell_windows": 12,
+   "start": "2026-10-30T07:45:00+00:00",
+   "end": "2026-10-30T09:30:00+00:00",
+   "cell_windows": 22,
    "area": {
     "lat_min": 58.0,
     "lat_max": 61.0,
-    "lon_min": 24.0,
+    "lon_min": 20.0,
     "lon_max": 26.0
    },
    "source": null,
@@ -214,13 +256,13 @@
   },
   {
    "region": "baltic",
-   "start": "2026-10-30T13:30:00+00:00",
-   "end": "2026-10-30T15:30:00+00:00",
-   "cell_windows": 16,
+   "start": "2026-10-30T12:00:00+00:00",
+   "end": "2026-10-30T16:15:00+00:00",
+   "cell_windows": 51,
    "area": {
     "lat_min": 58.0,
-    "lat_max": 60.0,
-    "lon_min": 23.0,
+    "lat_max": 61.0,
+    "lon_min": 22.0,
     "lon_max": 27.0
    },
    "source": null,
@@ -228,13 +270,13 @@
   },
   {
    "region": "baltic",
-   "start": "2026-10-30T17:30:00+00:00",
+   "start": "2026-10-30T16:30:00+00:00",
    "end": "2026-10-30T18:15:00+00:00",
-   "cell_windows": 9,
+   "cell_windows": 23,
    "area": {
-    "lat_min": 59.0,
+    "lat_min": 58.0,
     "lat_max": 61.0,
-    "lon_min": 22.0,
+    "lon_min": 21.0,
     "lon_max": 26.0
    },
    "source": null,
@@ -242,117 +284,88 @@
   },
   {
    "region": "baltic",
-   "start": "2026-10-30T07:45:00+00:00",
-   "end": "2026-10-30T09:00:00+00:00",
-   "cell_windows": 10,
+   "start": "2026-10-30T18:30:00+00:00",
+   "end": "2026-10-30T19:00:00+00:00",
+   "cell_windows": 6,
    "area": {
-    "lat_min": 59.0,
+    "lat_min": 58.0,
     "lat_max": 61.0,
-    "lon_min": 22.0,
-    "lon_max": 26.0
-   },
-   "source": null,
-   "confidence": "low"
-  },
-  {
-   "region": "baltic",
-   "start": "2026-10-30T15:45:00+00:00",
-   "end": "2026-10-30T16:15:00+00:00",
-   "cell_windows": 5,
-   "area": {
-    "lat_min": 59.0,
-    "lat_max": 60.0,
     "lon_min": 23.0,
-    "lon_max": 26.0
+    "lon_max": 25.0
    },
    "source": null,
    "confidence": "outside_coverage"
   },
   {
    "region": "baltic",
-   "start": "2026-10-30T22:30:00+00:00",
-   "end": "2026-10-30T23:15:00+00:00",
-   "cell_windows": 3,
-   "area": {
-    "lat_min": 59.0,
-    "lat_max": 60.0,
-    "lon_min": 24.0,
-    "lon_max": 25.0
-   },
-   "source": {
-    "lat": 58.7,
-    "lon": 28.3,
-    "radius_km": 50.0,
-    "meaning": "90% uncertainty area of a single ground jammer fitted to which aircraft were affected; not an attribution"
-   },
-   "confidence": "confident"
-  },
-  {
-   "region": "baltic",
-   "start": "2026-10-30T11:15:00+00:00",
+   "start": "2026-10-30T11:00:00+00:00",
    "end": "2026-10-30T11:45:00+00:00",
-   "cell_windows": 4,
+   "cell_windows": 5,
    "area": {
-    "lat_min": 59.0,
+    "lat_min": 58.0,
     "lat_max": 60.0,
     "lon_min": 25.0,
     "lon_max": 27.0
    },
    "source": null,
-   "confidence": "too_uncertain"
+   "confidence": "low"
+  },
+  {
+   "region": "baltic",
+   "start": "2026-10-30T04:15:00+00:00",
+   "end": "2026-10-30T05:00:00+00:00",
+   "cell_windows": 5,
+   "area": {
+    "lat_min": 59.0,
+    "lat_max": 61.0,
+    "lon_min": 22.0,
+    "lon_max": 26.0
+   },
+   "source": null,
+   "confidence": "low"
+  },
+  {
+   "region": "baltic",
+   "start": "2026-10-30T10:45:00+00:00",
+   "end": "2026-10-30T11:30:00+00:00",
+   "cell_windows": 3,
+   "area": {
+    "lat_min": 59.0,
+    "lat_max": 60.0,
+    "lon_min": 22.0,
+    "lon_max": 24.0
+   },
+   "source": null,
+   "confidence": "low"
+  },
+  {
+   "region": "baltic",
+   "start": "2026-10-30T22:15:00+00:00",
+   "end": "2026-10-30T23:30:00+00:00",
+   "cell_windows": 7,
+   "area": {
+    "lat_min": 59.0,
+    "lat_max": 61.0,
+    "lon_min": 23.0,
+    "lon_max": 26.0
+   },
+   "source": null,
+   "confidence": "low"
   },
   {
    "region": "east_med",
-   "start": "2026-10-30T17:00:00+00:00",
-   "end": "2026-10-30T18:00:00+00:00",
-   "cell_windows": 8,
+   "start": "2026-10-30T16:45:00+00:00",
+   "end": "2026-10-30T20:00:00+00:00",
+   "cell_windows": 42,
    "area": {
-    "lat_min": 33.0,
-    "lat_max": 35.0,
-    "lon_min": 35.0,
+    "lat_min": 32.0,
+    "lat_max": 36.0,
+    "lon_min": 34.0,
     "lon_max": 38.0
    },
    "source": {
-    "lat": 33.7,
+    "lat": 33.6,
     "lon": 36.0,
-    "radius_km": 110.0,
-    "meaning": "90% uncertainty area of a single ground jammer fitted to which aircraft were affected; not an attribution"
-   },
-   "confidence": "confident"
-  },
-  {
-   "region": "east_med",
-   "start": "2026-10-30T14:00:00+00:00",
-   "end": "2026-10-30T14:45:00+00:00",
-   "cell_windows": 4,
-   "area": {
-    "lat_min": 33.0,
-    "lat_max": 35.0,
-    "lon_min": 35.0,
-    "lon_max": 38.0
-   },
-   "source": {
-    "lat": 35.3,
-    "lon": 37.0,
-    "radius_km": 170.0,
-    "meaning": "90% uncertainty area of a single ground jammer fitted to which aircraft were affected; not an attribution"
-   },
-   "confidence": "confident"
-  },
-  {
-   "region": "east_med",
-   "start": "2026-10-30T14:45:00+00:00",
-   "end": "2026-10-30T15:15:00+00:00",
-   "cell_windows": 4,
-   "area": {
-    "lat_min": 33.0,
-    "lat_max": 35.0,
-    "lon_min": 35.0,
-    "lon_max": 38.0
-   },
-   "source": {
-    "lat": 33.8,
-    "lon": 35.8,
     "radius_km": 90.0,
     "meaning": "90% uncertainty area of a single ground jammer fitted to which aircraft were affected; not an attribution"
    },
@@ -360,28 +373,193 @@
   },
   {
    "region": "east_med",
-   "start": "2026-10-30T01:15:00+00:00",
-   "end": "2026-10-30T02:00:00+00:00",
+   "start": "2026-10-30T16:15:00+00:00",
+   "end": "2026-10-30T16:45:00+00:00",
    "cell_windows": 3,
    "area": {
-    "lat_min": 34.0,
+    "lat_min": 33.0,
     "lat_max": 35.0,
-    "lon_min": 36.0,
-    "lon_max": 37.0
+    "lon_min": 33.0,
+    "lon_max": 35.0
    },
    "source": {
-    "lat": 34.2,
-    "lon": 36.1,
+    "lat": 34.0,
+    "lon": 36.0,
     "radius_km": 50.0,
     "meaning": "90% uncertainty area of a single ground jammer fitted to which aircraft were affected; not an attribution"
    },
    "confidence": "confident"
   },
   {
+   "region": "east_med",
+   "start": "2026-10-30T03:30:00+00:00",
+   "end": "2026-10-30T04:15:00+00:00",
+   "cell_windows": 7,
+   "area": {
+    "lat_min": 33.0,
+    "lat_max": 37.0,
+    "lon_min": 34.0,
+    "lon_max": 38.0
+   },
+   "source": {
+    "lat": 34.1,
+    "lon": 35.9,
+    "radius_km": 50.0,
+    "meaning": "90% uncertainty area of a single ground jammer fitted to which aircraft were affected; not an attribution"
+   },
+   "confidence": "confident"
+  },
+  {
+   "region": "east_med",
+   "start": "2026-10-30T04:30:00+00:00",
+   "end": "2026-10-30T05:00:00+00:00",
+   "cell_windows": 3,
+   "area": {
+    "lat_min": 33.0,
+    "lat_max": 35.0,
+    "lon_min": 34.0,
+    "lon_max": 35.0
+   },
+   "source": {
+    "lat": 34.1,
+    "lon": 33.3,
+    "radius_km": 50.0,
+    "meaning": "90% uncertainty area of a single ground jammer fitted to which aircraft were affected; not an attribution"
+   },
+   "confidence": "confident"
+  },
+  {
+   "region": "east_med",
+   "start": "2026-10-30T06:00:00+00:00",
+   "end": "2026-10-30T06:30:00+00:00",
+   "cell_windows": 5,
+   "area": {
+    "lat_min": 33.0,
+    "lat_max": 35.0,
+    "lon_min": 34.0,
+    "lon_max": 37.0
+   },
+   "source": null,
+   "confidence": "too_uncertain"
+  },
+  {
+   "region": "east_med",
+   "start": "2026-10-30T08:45:00+00:00",
+   "end": "2026-10-30T09:30:00+00:00",
+   "cell_windows": 5,
+   "area": {
+    "lat_min": 33.0,
+    "lat_max": 35.0,
+    "lon_min": 34.0,
+    "lon_max": 37.0
+   },
+   "source": {
+    "lat": 34.1,
+    "lon": 36.5,
+    "radius_km": 60.0,
+    "meaning": "90% uncertainty area of a single ground jammer fitted to which aircraft were affected; not an attribution"
+   },
+   "confidence": "confident"
+  },
+  {
+   "region": "east_med",
+   "start": "2026-10-30T11:00:00+00:00",
+   "end": "2026-10-30T12:15:00+00:00",
+   "cell_windows": 11,
+   "area": {
+    "lat_min": 33.0,
+    "lat_max": 36.0,
+    "lon_min": 34.0,
+    "lon_max": 38.0
+   },
+   "source": null,
+   "confidence": "low"
+  },
+  {
+   "region": "east_med",
+   "start": "2026-10-30T12:45:00+00:00",
+   "end": "2026-10-30T16:00:00+00:00",
+   "cell_windows": 36,
+   "area": {
+    "lat_min": 33.0,
+    "lat_max": 36.0,
+    "lon_min": 34.0,
+    "lon_max": 38.0
+   },
+   "source": null,
+   "confidence": "low"
+  },
+  {
+   "region": "east_med",
+   "start": "2026-10-30T00:00:00+00:00",
+   "end": "2026-10-30T01:00:00+00:00",
+   "cell_windows": 10,
+   "area": {
+    "lat_min": 33.0,
+    "lat_max": 36.0,
+    "lon_min": 34.0,
+    "lon_max": 38.0
+   },
+   "source": null,
+   "confidence": "low"
+  },
+  {
+   "region": "east_med",
+   "start": "2026-10-30T01:15:00+00:00",
+   "end": "2026-10-30T02:00:00+00:00",
+   "cell_windows": 5,
+   "area": {
+    "lat_min": 33.0,
+    "lat_max": 35.0,
+    "lon_min": 35.0,
+    "lon_max": 37.0
+   },
+   "source": {
+    "lat": 34.2,
+    "lon": 36.1,
+    "radius_km": 60.0,
+    "meaning": "90% uncertainty area of a single ground jammer fitted to which aircraft were affected; not an attribution"
+   },
+   "confidence": "confident"
+  },
+  {
+   "region": "east_med",
+   "start": "2026-10-30T23:15:00+00:00",
+   "end": "2026-10-31T00:00:00+00:00",
+   "cell_windows": 6,
+   "area": {
+    "lat_min": 33.0,
+    "lat_max": 35.0,
+    "lon_min": 34.0,
+    "lon_max": 38.0
+   },
+   "source": {
+    "lat": 33.5,
+    "lon": 35.7,
+    "radius_km": 50.0,
+    "meaning": "90% uncertainty area of a single ground jammer fitted to which aircraft were affected; not an attribution"
+   },
+   "confidence": "confident"
+  },
+  {
+   "region": "east_med",
+   "start": "2026-10-30T20:45:00+00:00",
+   "end": "2026-10-30T21:15:00+00:00",
+   "cell_windows": 5,
+   "area": {
+    "lat_min": 33.0,
+    "lat_max": 35.0,
+    "lon_min": 35.0,
+    "lon_max": 38.0
+   },
+   "source": null,
+   "confidence": "too_uncertain"
+  },
+  {
    "region": "black_sea",
-   "start": "2026-10-30T02:15:00+00:00",
-   "end": "2026-10-30T02:45:00+00:00",
-   "cell_windows": 9,
+   "start": "2026-10-30T02:00:00+00:00",
+   "end": "2026-10-30T05:00:00+00:00",
+   "cell_windows": 55,
    "area": {
     "lat_min": 41.0,
     "lat_max": 44.0,
@@ -393,13 +571,13 @@
   },
   {
    "region": "black_sea",
-   "start": "2026-10-30T00:15:00+00:00",
+   "start": "2026-10-30T00:00:00+00:00",
    "end": "2026-10-30T01:15:00+00:00",
-   "cell_windows": 7,
+   "cell_windows": 13,
    "area": {
     "lat_min": 41.0,
-    "lat_max": 44.0,
-    "lon_min": 29.0,
+    "lat_max": 45.0,
+    "lon_min": 28.0,
     "lon_max": 31.0
    },
    "source": null,
@@ -407,12 +585,31 @@
   },
   {
    "region": "black_sea",
-   "start": "2026-10-30T02:45:00+00:00",
-   "end": "2026-10-30T05:00:00+00:00",
-   "cell_windows": 27,
+   "start": "2026-10-30T05:15:00+00:00",
+   "end": "2026-10-30T06:00:00+00:00",
+   "cell_windows": 5,
    "area": {
     "lat_min": 41.0,
     "lat_max": 44.0,
+    "lon_min": 28.0,
+    "lon_max": 32.0
+   },
+   "source": {
+    "lat": 44.2,
+    "lon": 32.9,
+    "radius_km": 50.0,
+    "meaning": "90% uncertainty area of a single ground jammer fitted to which aircraft were affected; not an attribution"
+   },
+   "confidence": "confident"
+  },
+  {
+   "region": "black_sea",
+   "start": "2026-10-30T07:15:00+00:00",
+   "end": "2026-10-30T10:45:00+00:00",
+   "cell_windows": 38,
+   "area": {
+    "lat_min": 41.0,
+    "lat_max": 45.0,
     "lon_min": 28.0,
     "lon_max": 32.0
    },
@@ -423,7 +620,7 @@
    "region": "black_sea",
    "start": "2026-10-30T10:45:00+00:00",
    "end": "2026-10-30T11:30:00+00:00",
-   "cell_windows": 3,
+   "cell_windows": 4,
    "area": {
     "lat_min": 41.0,
     "lat_max": 43.0,
@@ -435,18 +632,18 @@
   },
   {
    "region": "black_sea",
-   "start": "2026-10-30T14:00:00+00:00",
-   "end": "2026-10-30T14:30:00+00:00",
+   "start": "2026-10-30T11:45:00+00:00",
+   "end": "2026-10-30T12:15:00+00:00",
    "cell_windows": 4,
    "area": {
     "lat_min": 41.0,
     "lat_max": 44.0,
-    "lon_min": 29.0,
+    "lon_min": 28.0,
     "lon_max": 31.0
    },
    "source": {
-    "lat": 45.1,
-    "lon": 33.5,
+    "lat": 44.3,
+    "lon": 33.4,
     "radius_km": 50.0,
     "meaning": "90% uncertainty area of a single ground jammer fitted to which aircraft were affected; not an attribution"
    },
@@ -454,28 +651,9 @@
   },
   {
    "region": "black_sea",
-   "start": "2026-10-30T15:45:00+00:00",
-   "end": "2026-10-30T16:45:00+00:00",
-   "cell_windows": 8,
-   "area": {
-    "lat_min": 41.0,
-    "lat_max": 43.0,
-    "lon_min": 29.0,
-    "lon_max": 32.0
-   },
-   "source": {
-    "lat": 44.7,
-    "lon": 33.6,
-    "radius_km": 50.0,
-    "meaning": "90% uncertainty area of a single ground jammer fitted to which aircraft were affected; not an attribution"
-   },
-   "confidence": "confident"
-  },
-  {
-   "region": "black_sea",
-   "start": "2026-10-30T08:00:00+00:00",
-   "end": "2026-10-30T09:15:00+00:00",
-   "cell_windows": 11,
+   "start": "2026-10-30T13:15:00+00:00",
+   "end": "2026-10-30T17:15:00+00:00",
+   "cell_windows": 46,
    "area": {
     "lat_min": 41.0,
     "lat_max": 45.0,
@@ -484,6 +662,58 @@
    },
    "source": null,
    "confidence": "low"
+  },
+  {
+   "region": "black_sea",
+   "start": "2026-10-30T17:45:00+00:00",
+   "end": "2026-10-30T18:15:00+00:00",
+   "cell_windows": 5,
+   "area": {
+    "lat_min": 41.0,
+    "lat_max": 43.0,
+    "lon_min": 29.0,
+    "lon_max": 33.0
+   },
+   "source": {
+    "lat": 44.6,
+    "lon": 33.6,
+    "radius_km": 50.0,
+    "meaning": "90% uncertainty area of a single ground jammer fitted to which aircraft were affected; not an attribution"
+   },
+   "confidence": "confident"
+  },
+  {
+   "region": "black_sea",
+   "start": "2026-10-30T21:30:00+00:00",
+   "end": "2026-10-30T23:15:00+00:00",
+   "cell_windows": 18,
+   "area": {
+    "lat_min": 41.0,
+    "lat_max": 46.0,
+    "lon_min": 28.0,
+    "lon_max": 32.0
+   },
+   "source": null,
+   "confidence": "low"
+  },
+  {
+   "region": "black_sea",
+   "start": "2026-10-30T23:15:00+00:00",
+   "end": "2026-10-31T00:00:00+00:00",
+   "cell_windows": 7,
+   "area": {
+    "lat_min": 41.0,
+    "lat_max": 45.0,
+    "lon_min": 28.0,
+    "lon_max": 32.0
+   },
+   "source": {
+    "lat": 44.4,
+    "lon": 33.4,
+    "radius_km": 50.0,
+    "meaning": "90% uncertainty area of a single ground jammer fitted to which aircraft were affected; not an attribution"
+   },
+   "confidence": "confident"
   },
   {
    "region": "black_sea",
@@ -501,18 +731,46 @@
   },
   {
    "region": "black_sea",
-   "start": "2026-10-30T00:00:00+00:00",
-   "end": "2026-10-30T00:15:00+00:00",
+   "start": "2026-10-30T02:15:00+00:00",
+   "end": "2026-10-30T02:45:00+00:00",
    "cell_windows": 3,
+   "area": {
+    "lat_min": 41.0,
+    "lat_max": 42.0,
+    "lon_min": 38.0,
+    "lon_max": 40.0
+   },
+   "source": null,
+   "confidence": "too_uncertain"
+  },
+  {
+   "region": "black_sea",
+   "start": "2026-10-30T00:00:00+00:00",
+   "end": "2026-10-30T01:00:00+00:00",
+   "cell_windows": 10,
    "area": {
     "lat_min": 41.0,
     "lat_max": 42.0,
     "lon_min": 39.0,
     "lon_max": 42.0
    },
+   "source": null,
+   "confidence": "low"
+  },
+  {
+   "region": "black_sea",
+   "start": "2026-10-30T03:15:00+00:00",
+   "end": "2026-10-30T04:00:00+00:00",
+   "cell_windows": 3,
+   "area": {
+    "lat_min": 41.0,
+    "lat_max": 42.0,
+    "lon_min": 39.0,
+    "lon_max": 40.0
+   },
    "source": {
-    "lat": 45.2,
-    "lon": 38.1,
+    "lat": 45.1,
+    "lon": 38.8,
     "radius_km": 50.0,
     "meaning": "90% uncertainty area of a single ground jammer fitted to which aircraft were affected; not an attribution"
    },
@@ -520,75 +778,126 @@
   },
   {
    "region": "black_sea",
-   "start": "2026-10-30T10:00:00+00:00",
-   "end": "2026-10-30T10:45:00+00:00",
-   "cell_windows": 3,
+   "start": "2026-10-30T04:45:00+00:00",
+   "end": "2026-10-30T06:15:00+00:00",
+   "cell_windows": 8,
    "area": {
-    "lat_min": 42.0,
-    "lat_max": 43.0,
-    "lon_min": 29.0,
-    "lon_max": 30.0
+    "lat_min": 41.0,
+    "lat_max": 42.0,
+    "lon_min": 39.0,
+    "lon_max": 42.0
    },
    "source": null,
    "confidence": "low"
   },
   {
    "region": "black_sea",
-   "start": "2026-10-30T14:45:00+00:00",
+   "start": "2026-10-30T15:00:00+00:00",
    "end": "2026-10-30T15:30:00+00:00",
    "cell_windows": 4,
    "area": {
-    "lat_min": 42.0,
-    "lat_max": 44.0,
-    "lon_min": 28.0,
-    "lon_max": 31.0
+    "lat_min": 41.0,
+    "lat_max": 42.0,
+    "lon_min": 39.0,
+    "lon_max": 42.0
+   },
+   "source": null,
+   "confidence": "low"
+  },
+  {
+   "region": "black_sea",
+   "start": "2026-10-30T23:00:00+00:00",
+   "end": "2026-10-30T23:45:00+00:00",
+   "cell_windows": 5,
+   "area": {
+    "lat_min": 41.0,
+    "lat_max": 42.0,
+    "lon_min": 39.0,
+    "lon_max": 42.0
+   },
+   "source": null,
+   "confidence": "low"
+  },
+  {
+   "region": "punjab",
+   "start": "2026-10-30T19:30:00+00:00",
+   "end": "2026-10-30T20:15:00+00:00",
+   "cell_windows": 6,
+   "area": {
+    "lat_min": 29.0,
+    "lat_max": 31.0,
+    "lon_min": 74.0,
+    "lon_max": 77.0
+   },
+   "source": null,
+   "confidence": "low"
+  },
+  {
+   "region": "punjab",
+   "start": "2026-10-30T20:30:00+00:00",
+   "end": "2026-10-30T21:30:00+00:00",
+   "cell_windows": 7,
+   "area": {
+    "lat_min": 29.0,
+    "lat_max": 32.0,
+    "lon_min": 72.0,
+    "lon_max": 75.0
+   },
+   "source": null,
+   "confidence": "low"
+  },
+  {
+   "region": "punjab",
+   "start": "2026-10-30T09:00:00+00:00",
+   "end": "2026-10-30T09:30:00+00:00",
+   "cell_windows": 3,
+   "area": {
+    "lat_min": 29.0,
+    "lat_max": 32.0,
+    "lon_min": 74.0,
+    "lon_max": 76.0
+   },
+   "source": null,
+   "confidence": "low"
+  },
+  {
+   "region": "punjab",
+   "start": "2026-10-30T22:00:00+00:00",
+   "end": "2026-10-30T22:30:00+00:00",
+   "cell_windows": 6,
+   "area": {
+    "lat_min": 29.0,
+    "lat_max": 32.0,
+    "lon_min": 74.0,
+    "lon_max": 77.0
+   },
+   "source": null,
+   "confidence": "low"
+  },
+  {
+   "region": "punjab",
+   "start": "2026-10-30T18:30:00+00:00",
+   "end": "2026-10-30T19:00:00+00:00",
+   "cell_windows": 3,
+   "area": {
+    "lat_min": 30.0,
+    "lat_max": 32.0,
+    "lon_min": 73.0,
+    "lon_max": 75.0
    },
    "source": {
-    "lat": 44.4,
-    "lon": 32.7,
+    "lat": 30.2,
+    "lon": 74.0,
     "radius_km": 50.0,
     "meaning": "90% uncertainty area of a single ground jammer fitted to which aircraft were affected; not an attribution"
    },
    "confidence": "confident"
   },
   {
-   "region": "black_sea",
-   "start": "2026-10-30T13:15:00+00:00",
-   "end": "2026-10-30T13:45:00+00:00",
-   "cell_windows": 3,
-   "area": {
-    "lat_min": 42.0,
-    "lat_max": 43.0,
-    "lon_min": 30.0,
-    "lon_max": 32.0
-   },
-   "source": {
-    "lat": 45.5,
-    "lon": 32.6,
-    "radius_km": 100.0,
-    "meaning": "90% uncertainty area of a single ground jammer fitted to which aircraft were affected; not an attribution"
-   },
-   "confidence": "confident"
-  },
-  {
-   "region": "black_sea",
-   "start": "2026-10-30T23:30:00+00:00",
-   "end": "2026-10-31T00:00:00+00:00",
-   "cell_windows": 3,
-   "area": {
-    "lat_min": 42.0,
-    "lat_max": 44.0,
-    "lon_min": 28.0,
-    "lon_max": 31.0
-   },
-   "source": null,
-   "confidence": "too_uncertain"
-  },
-  {
    "region": "punjab",
    "start": "2026-10-30T09:45:00+00:00",
    "end": "2026-10-30T10:15:00+00:00",
-   "cell_windows": 5,
+   "cell_windows": 7,
    "area": {
     "lat_min": 30.0,
     "lat_max": 32.0,
@@ -599,14 +908,28 @@
    "confidence": "low"
   },
   {
+   "region": "punjab",
+   "start": "2026-10-30T17:30:00+00:00",
+   "end": "2026-10-30T18:15:00+00:00",
+   "cell_windows": 6,
+   "area": {
+    "lat_min": 30.0,
+    "lat_max": 32.0,
+    "lon_min": 73.0,
+    "lon_max": 76.0
+   },
+   "source": null,
+   "confidence": "low"
+  },
+  {
    "region": "central_europe",
    "start": "2026-10-30T04:00:00+00:00",
-   "end": "2026-10-30T04:30:00+00:00",
-   "cell_windows": 3,
+   "end": "2026-10-30T05:00:00+00:00",
+   "cell_windows": 12,
    "area": {
-    "lat_min": 50.0,
+    "lat_min": 47.0,
     "lat_max": 52.0,
-    "lon_min": 9.0,
+    "lon_min": 7.0,
     "lon_max": 11.0
    },
    "source": null,
