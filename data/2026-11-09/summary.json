@@ -1,7 +1,7 @@
 {
  "schema": "gnssguard-public/1",
  "date": "2026-11-09",
- "generated_at": "2026-11-10T13:38:43+00:00",
+ "generated_at": "2026-12-03T05:26:56+00:00",
  "published": true,
  "day_reasons": [],
  "needs_review": [],
@@ -22,7 +22,7 @@
   },
   "hash": "81062b5eb365",
   "label_threshold": 0.5,
-  "score_meaning": "p_jamming and p_spoofing are model scores, calibrated (isotonic) against the system's own training labels (weak rules and simulated attacks) on its validation day: of cells scored 0.8, about 8 in 10 carried those labels in testing. They are not validated probabilities of real interference. In practice almost every cell scores below 0.1 or above 0.9; on hand-labeled cells, scores of 0.9 or more were interference 97% of the time and scores below 0.1 were 7% of the time (a third of the time over the Black Sea). The label uses the uncalibrated score at the threshold given.",
+  "score_meaning": "p_jamming and p_spoofing are model scores, calibrated (isotonic) against the system's own training labels (weak rules and simulated attacks) on its validation day: of cells scored 0.8, about 8 in 10 carried those labels in testing. They are not validated probabilities of real interference. In practice almost every cell scores below 0.1 or above 0.9; on hand-labeled cells, scores of 0.9 or more were interference 97% of the time and scores below 0.1 were 7% of the time (a third of the time over the Black Sea). These scores and model_label are an experimental layer: since 0.3.0 the published label is decided by label_rule, not by the model (on the sealed test the model found 56% of interference, a simple integrity rule 74%).",
   "reviewed_score_bands": {
    "source": "calibration set 1: 150 hand-reviewed cells, 15-21 Sep 2026 (docs/evaluation_protocol.md)",
    "bands": [
@@ -93,7 +93,7 @@
   "card": "https://github.com/sahilprg/gnss-interference/blob/main/docs/model_card.md"
  },
  "config": {
-  "code_version": "0.2.1.dev0",
+  "code_version": "0.3.0",
   "schema": "gnssguard-public/1",
   "regions": [
    "baltic",
@@ -106,7 +106,9 @@
   "window_min": 15,
   "min_aircraft": 3,
   "label_threshold": 0.5,
-  "points_schema": "points/2",
+  "label_rule": "rules (label model); otherwise jamming if at least 25% of usable aircraft report degraded NIC; otherwise 'possible' where the rules give no verdict (in practice one degraded aircraft of 5-9: with 3 or 4 aircraft one is already 25%); otherwise normal. Cells with 1-2 aircraft: the model's flags. The model's own label is published as model_label.",
+  "nic_flag_share": 0.25,
+  "points_schema": "points/3",
   "region_boxes": {
    "baltic": [
     53.0,
@@ -140,8 +142,8 @@
    ]
   },
   "features_hash": "1cd812bebb9c",
-  "hash": "d86d0c2b20f4",
-  "commit": "c5b37cbf9a228b1d210463eb8080d5c97be3bc35",
+  "hash": "e9caf75bfb08",
+  "commit": "2d31feb235b5c58d94d4466847004c6921928375",
   "dirty": false,
   "constraints_hash": "c47bcb34336d"
  },
@@ -176,9 +178,10 @@
     52
    ],
    "low_coverage_cells": 2308,
-   "sparse_flagged_cells": 325,
-   "flagged_share": 0.4065,
-   "jamming_share": 0.4065,
+   "sparse_flagged_cells": 317,
+   "possible_cells": 1,
+   "flagged_share": 0.5231,
+   "jamming_share": 0.5231,
    "spoofing_share": 0.0013,
    "rule_disagreement": 0.0,
    "status": "published",
@@ -217,8 +220,9 @@
    ],
    "low_coverage_cells": 1477,
    "sparse_flagged_cells": 0,
-   "flagged_share": 0.0206,
-   "jamming_share": 0.0206,
+   "possible_cells": 0,
+   "flagged_share": 0.093,
+   "jamming_share": 0.093,
    "spoofing_share": 0.0007,
    "rule_disagreement": 0.0,
    "status": "published",
@@ -257,8 +261,9 @@
    ],
    "low_coverage_cells": 582,
    "sparse_flagged_cells": 19,
-   "flagged_share": 0.1554,
-   "jamming_share": 0.1462,
+   "possible_cells": 2,
+   "flagged_share": 0.2846,
+   "jamming_share": 0.2755,
    "spoofing_share": 0.017,
    "rule_disagreement": 0.0,
    "status": "published",
@@ -297,8 +302,9 @@
    ],
    "low_coverage_cells": 635,
    "sparse_flagged_cells": 1,
-   "flagged_share": 0.0728,
-   "jamming_share": 0.0539,
+   "possible_cells": 0,
+   "flagged_share": 0.2237,
+   "jamming_share": 0.2049,
    "spoofing_share": 0.0243,
    "rule_disagreement": 0.0,
    "status": "published",
@@ -337,8 +343,9 @@
    ],
    "low_coverage_cells": 261,
    "sparse_flagged_cells": 0,
-   "flagged_share": 0.0052,
-   "jamming_share": 0.0052,
+   "possible_cells": 0,
+   "flagged_share": 0.0171,
+   "jamming_share": 0.0171,
    "spoofing_share": 0.0,
    "rule_disagreement": 0.0,
    "status": "published",
@@ -347,7 +354,7 @@
    "review": []
   }
  },
- "incidents": 38,
+ "incidents": 50,
  "outside_reports": {
   "checked": 6,
   "seen": 4

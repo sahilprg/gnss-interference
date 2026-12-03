@@ -83,16 +83,25 @@
   "updated": "2026-12-02T00:10:07+00:00",
   "regions_withheld": []
  },
+ "2026-11-07": {
+  "attempts": 1,
+  "points_schema": "points/3",
+  "state": "complete",
+  "updated": "2026-12-03T05:18:15+00:00",
+  "regions_withheld": []
+ },
  "2026-11-08": {
   "attempts": 1,
+  "points_schema": "points/3",
   "state": "complete",
-  "updated": "2026-11-09T14:03:59+00:00",
+  "updated": "2026-12-03T05:22:26+00:00",
   "regions_withheld": []
  },
  "2026-11-09": {
   "attempts": 1,
+  "points_schema": "points/3",
   "state": "complete",
-  "updated": "2026-11-10T13:38:43+00:00",
+  "updated": "2026-12-03T05:26:56+00:00",
   "regions_withheld": []
  },
  "2026-11-10": {
@@ -223,6 +232,13 @@
   "points_schema": "points/3",
   "state": "complete",
   "updated": "2026-12-02T00:00:21+00:00",
+  "regions_withheld": []
+ },
+ "2026-12-02": {
+  "attempts": 1,
+  "points_schema": "points/3",
+  "state": "complete",
+  "updated": "2026-12-03T05:14:11+00:00",
   "regions_withheld": []
  }
 }
