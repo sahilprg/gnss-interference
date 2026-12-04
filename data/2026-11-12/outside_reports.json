@@ -14,9 +14,9 @@
     28.0,
     41.5
    ],
-   "judged_inside": 647,
-   "share_inside": 0.102,
-   "share_outside": 0.4674,
+   "judged_inside": 651,
+   "share_inside": 0.235,
+   "share_outside": 0.6882,
    "verdict": "not seen"
   },
   {
@@ -31,9 +31,9 @@
     31.5,
     35.0
    ],
-   "judged_inside": 637,
-   "share_inside": 0.0094,
-   "share_outside": 0.0386,
+   "judged_inside": 641,
+   "share_inside": 0.0546,
+   "share_outside": 0.1277,
    "verdict": "not seen"
   },
   {
@@ -48,9 +48,9 @@
     34.6,
     36.7
    ],
-   "judged_inside": 145,
-   "share_inside": 0.1103,
-   "share_outside": 0.0158,
+   "judged_inside": 144,
+   "share_inside": 0.3194,
+   "share_outside": 0.0692,
    "verdict": "seen"
   },
   {
@@ -66,8 +66,8 @@
     74.6
    ],
    "judged_inside": 116,
-   "share_inside": 0.181,
-   "share_outside": 0.0611,
+   "share_inside": 0.3707,
+   "share_outside": 0.0833,
    "verdict": "seen"
   },
   {
@@ -84,7 +84,7 @@
    ],
    "judged_inside": 34,
    "share_inside": 1.0,
-   "share_outside": 0.3997,
+   "share_outside": 0.517,
    "verdict": "seen"
   },
   {
@@ -101,7 +101,7 @@
    ],
    "judged_inside": 9,
    "share_inside": 1.0,
-   "share_outside": 0.41,
+   "share_outside": 0.5252,
    "verdict": "too few cells"
   }
  ],

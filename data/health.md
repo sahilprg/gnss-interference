@@ -1,8 +1,8 @@
-Data: **fresh** (newest published day 2026-12-02, 1 days before 2026-12-03; 18 days waiting)
+Data: **fresh** (newest published day 2026-12-03, 1 days before 2026-12-04; 15 days waiting)
 
-Model: **ok** after 2026-12-02
+Model: **retrain_recommended** after 2026-12-03
 
-- no retraining signal
+- calm central_europe flagged 1.57% of judged cells on average over 7 days (limit 1.5%)
 
 Processing: **ok**
 
