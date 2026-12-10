@@ -1,7 +1,19 @@
 {
  "schema": "gnssguard-public/1",
- "latest": "2026-12-08",
+ "latest": "2026-12-09",
  "days": [
+  {
+   "date": "2026-12-09",
+   "published": true,
+   "regions": {
+    "baltic": "published",
+    "east_med": "published",
+    "black_sea": "published",
+    "punjab": "published",
+    "central_europe": "published"
+   },
+   "points_schema": "points/3"
+  },
   {
    "date": "2026-12-08",
    "published": true,
@@ -87,6 +99,18 @@
    "points_schema": "points/3"
   },
   {
+   "date": "2026-12-01",
+   "published": true,
+   "regions": {
+    "baltic": "published",
+    "east_med": "published",
+    "black_sea": "published",
+    "punjab": "published",
+    "central_europe": "published"
+   },
+   "points_schema": "points/3"
+  },
+  {
    "date": "2026-11-30",
    "published": true,
    "regions": {
@@ -143,7 +167,8 @@
     "black_sea": "published",
     "punjab": "published",
     "central_europe": "published"
-   }
+   },
+   "points_schema": "points/3"
   },
   {
    "date": "2026-11-25",
