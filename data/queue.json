@@ -333,5 +333,12 @@
   "state": "complete",
   "updated": "2026-12-12T20:55:28+00:00",
   "regions_withheld": []
+ },
+ "2026-12-12": {
+  "attempts": 1,
+  "points_schema": "points/3",
+  "state": "complete",
+  "updated": "2026-12-13T20:04:06+00:00",
+  "regions_withheld": []
  }
 }
