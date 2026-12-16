@@ -8,7 +8,7 @@
   "limit_days": 3
  },
  "checked_on": "2026-12-16",
- "generated_utc": "2026-12-16T01:24:44+00:00",
+ "generated_utc": "2026-12-16T16:03:23+00:00",
  "checked_through": "2026-12-15",
  "reasons": [
   "the model's newest training day (2026-10-24) is 53 days before today (limit 45)",
