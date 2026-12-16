@@ -2,31 +2,31 @@
  "status": "retrain_recommended",
  "freshness": {
   "status": "fresh",
-  "newest_published_day": "2026-12-13",
+  "newest_published_day": "2026-12-15",
   "days_behind": 1,
   "backlog_days": 0,
   "limit_days": 3
  },
- "checked_on": "2026-12-14",
- "generated_utc": "2026-12-14T22:54:54+00:00",
- "checked_through": "2026-12-13",
+ "checked_on": "2026-12-16",
+ "generated_utc": "2026-12-16T01:24:44+00:00",
+ "checked_through": "2026-12-15",
  "reasons": [
-  "the model's newest training day (2026-10-24) is 51 days before today (limit 45)",
-  "calm central_europe flagged 1.64% of judged cells on average over 7 days (limit 1.5%)"
+  "the model's newest training day (2026-10-24) is 53 days before today (limit 45)",
+  "calm central_europe flagged 1.76% of judged cells on average over 7 days (limit 1.5%)"
  ],
  "notes": [],
  "signals": {
-  "model_age_days": 51,
-  "control_flagged_share_7d": 0.0164,
-  "baltic_rule_disagreement_7d": 0.0006,
+  "model_age_days": 53,
+  "control_flagged_share_7d": 0.0176,
+  "baltic_rule_disagreement_7d": 0.0008,
   "baltic_coverage_ratio": 1.09,
-  "black_sea_rule_disagreement_7d": 0.003,
-  "black_sea_coverage_ratio": 0.99,
-  "central_europe_rule_disagreement_7d": 0.0004,
-  "central_europe_coverage_ratio": 0.99,
-  "east_med_rule_disagreement_7d": 0.001,
-  "east_med_coverage_ratio": 1.0,
-  "punjab_rule_disagreement_7d": 0.0005,
+  "black_sea_rule_disagreement_7d": 0.0042,
+  "black_sea_coverage_ratio": 1.0,
+  "central_europe_rule_disagreement_7d": 0.001,
+  "central_europe_coverage_ratio": 1.0,
+  "east_med_rule_disagreement_7d": 0.0029,
+  "east_med_coverage_ratio": 0.98,
+  "punjab_rule_disagreement_7d": 0.0022,
   "punjab_coverage_ratio": 0.89
  },
  "processing": {
