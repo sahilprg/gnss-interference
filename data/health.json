@@ -2,25 +2,25 @@
  "status": "retrain_recommended",
  "freshness": {
   "status": "fresh",
-  "newest_published_day": "2026-12-15",
+  "newest_published_day": "2026-12-16",
   "days_behind": 1,
   "backlog_days": 0,
   "limit_days": 3
  },
- "checked_on": "2026-12-16",
- "generated_utc": "2026-12-16T16:03:23+00:00",
- "checked_through": "2026-12-15",
+ "checked_on": "2026-12-17",
+ "generated_utc": "2026-12-17T11:48:15+00:00",
+ "checked_through": "2026-12-16",
  "reasons": [
-  "the model's newest training day (2026-10-24) is 53 days before today (limit 45)",
-  "calm central_europe flagged 1.76% of judged cells on average over 7 days (limit 1.5%)"
+  "the model's newest training day (2026-10-24) is 54 days before today (limit 45)",
+  "calm central_europe flagged 1.71% of judged cells on average over 7 days (limit 1.5%)"
  ],
  "notes": [],
  "signals": {
-  "model_age_days": 53,
-  "control_flagged_share_7d": 0.0176,
+  "model_age_days": 54,
+  "control_flagged_share_7d": 0.0171,
   "baltic_rule_disagreement_7d": 0.0008,
   "baltic_coverage_ratio": 1.09,
-  "black_sea_rule_disagreement_7d": 0.0042,
+  "black_sea_rule_disagreement_7d": 0.004,
   "black_sea_coverage_ratio": 1.0,
   "central_europe_rule_disagreement_7d": 0.001,
   "central_europe_coverage_ratio": 1.0,
