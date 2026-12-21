@@ -389,5 +389,12 @@
   "state": "complete",
   "updated": "2026-12-20T10:58:55+00:00",
   "regions_withheld": []
+ },
+ "2026-12-20": {
+  "attempts": 1,
+  "points_schema": "points/3",
+  "state": "complete",
+  "updated": "2026-12-21T13:10:49+00:00",
+  "regions_withheld": []
  }
 }
