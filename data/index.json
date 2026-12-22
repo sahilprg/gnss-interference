@@ -1,7 +1,19 @@
 {
  "schema": "gnssguard-public/1",
- "latest": "2026-12-20",
+ "latest": "2026-12-21",
  "days": [
+  {
+   "date": "2026-12-21",
+   "published": true,
+   "regions": {
+    "baltic": "published",
+    "east_med": "published",
+    "black_sea": "published",
+    "punjab": "withheld",
+    "central_europe": "published"
+   },
+   "points_schema": "points/3"
+  },
   {
    "date": "2026-12-20",
    "published": true,

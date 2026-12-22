@@ -396,5 +396,14 @@
   "state": "complete",
   "updated": "2026-12-21T13:10:49+00:00",
   "regions_withheld": []
+ },
+ "2026-12-21": {
+  "attempts": 1,
+  "points_schema": "points/3",
+  "state": "withheld",
+  "updated": "2026-12-22T12:51:23+00:00",
+  "regions_withheld": [
+   "punjab"
+  ]
  }
 }
