@@ -448,13 +448,13 @@
   },
   {
    "date": "2026-11-16",
-   "published": false,
+   "published": true,
    "regions": {
-    "baltic": "withheld",
-    "east_med": "withheld",
-    "black_sea": "withheld",
-    "punjab": "withheld",
-    "central_europe": "withheld"
+    "baltic": "published",
+    "east_med": "published",
+    "black_sea": "published",
+    "punjab": "published",
+    "central_europe": "published"
    },
    "points_schema": "points/3"
   },
