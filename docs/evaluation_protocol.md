@@ -1475,3 +1475,35 @@ points on new days, or recall does not rise, the label fails and is reported as 
 **Archived before the first test day:** release 0.3.0 on Zenodo, 28 Nov 2026, commit
 9db1da6 ([doi:10.5281/zenodo.24625725](https://doi.org/10.5281/zenodo.24625725)), with
 this declaration and the code that implements it; three days before the first test day.
+
+## Correction 4 (21 Dec 2026, before the follow-up draw): a short copy of a day was read as the whole day
+
+**Found** from the health check: 16 Nov 2026, published normally on 17 Nov, was withheld
+when the nightly job redid it in points/3 (three tries, 6-8 Dec), every region with about
+40% of its usual aircraft.
+
+**The cause.** adsb.lol lists a preferred copy for each day and can change it after the
+fact. For 16 Nov it now prefers `staging-0`, whose archive ends after 2.00 of its 3.64 GB
+(27,959 aircraft tracks); the `prod-0` copy, read on 17 Nov and by the labeler's laptop on
+19 Nov for the sealed test, is whole (68,052 tracks, 3.64 GB). Ingest checked that each
+downloaded part arrived complete, but not that the archive's contents run to the end of
+its bytes, so it read the short copy as a whole day. The quality gates caught the
+shortfall and withheld the day, so nothing short was published, but a smaller shortfall
+could pass them.
+
+**Fix (`ingest/pipeline.py`, `ingest/releases.py`).** Before reading a copy, ingest gets
+its size; a copy whose archive ends before 95% of its bytes is skipped as short, and the
+next copy of that day is read (adsb.lol's preferred one first, then its other releases).
+If every copy is short, the day is marked incomplete (withheld and retried, never
+published short). The manifest records each skipped copy. Tests build a short copy and
+check that it is skipped, that an all-short day is incomplete, and that a deliberate
+sample run is not mistaken for a short copy. On 16 Nov itself the fixed ingest skips
+`staging-0` and reads `prod-0`.
+
+**What it touches.** Only how a day's archive is read; the sampling and scoring code of
+the follow-up test is unchanged. **The sealed test is unaffected:** its cells came from
+the labeler's ingest of 19 Nov, which read `prod-0` for 16 Nov (7,005,950 points, all
+seven regions) and normal copies for the other days. **The follow-up days 1-14 Dec** were
+all published with normal aircraft counts in every region (checked before the draw, on
+counts only); five of them come from `staging-0` copies, which the fixed ingest reads
+only if they are whole.

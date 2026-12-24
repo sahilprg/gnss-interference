@@ -22,7 +22,7 @@ from typing import Any
 
 from gnssguard import __version__
 from gnssguard.config import Region
-from gnssguard.ingest.releases import resolve_day
+from gnssguard.ingest.releases import candidates, total_size
 from gnssguard.ingest.stream import MultiPartStream
 from gnssguard.ingest.trace import bounds_of, iter_rows
 from gnssguard.ingest.writer import RegionWriter
@@ -43,6 +43,9 @@ def manifest_path(out_root: Path, day: dt.date) -> Path:
 
 POINTS_SCHEMA = "points/3"  # points/3: quality fields expire with readsb (bug 3, Nov 2026)
 MAX_DECODE_ERROR_SHARE = 0.001  # more unreadable trace files than this: day incomplete
+# a copy whose archive ends before this share of its bytes holds only part of the day
+# (adsb.lol's preferred copy of 2026-11-16 ended at 55%); the next copy is tried
+MIN_ARCHIVE_SHARE = 0.95
 
 
 def field_presence(folder: Path, max_age_s: float = 30.0) -> dict:
@@ -113,38 +116,15 @@ def _decode(raw: bytes) -> dict:
     return _loads(raw)
 
 
-def ingest_day(
-    day: dt.date,
-    regions: Sequence[Region],
-    out_root: str | Path,
-    *,
-    sources: Sequence[str] | None = None,
-    max_traces: int | None = None,
-    force: bool = False,
-    log_every: int = 25_000,
-    max_decode_error_share: float = MAX_DECODE_ERROR_SHARE,
-) -> dict:
-    """Process one day. Returns the manifest dict.
-
-    sources: part URLs or local paths in order; resolved from adsb.lol when omitted.
-    max_traces: stop after this many trace files (sampling / smoke tests).
-    """
-    out_root = Path(out_root)
-    if is_done(out_root, day, regions) and not force:
-        log.info("%s already ingested; use --force to redo", day)
-        return json.loads(manifest_path(out_root, day).read_text(encoding="utf-8"))
-
-    sources = list(sources) if sources else resolve_day(day)
-    tmp_root = out_root / f".tmp-{day.isoformat()}"
-    shutil.rmtree(tmp_root, ignore_errors=True)
-    writer = RegionWriter(tmp_root, day.isoformat())
+def _read_archive(day, sources, regions, writer, max_traces, log_every):
+    """Read one copy of a day into writer. Returns (rows per region, stats, bytes read,
+    complete, stopped early on purpose)."""
     bounds = bounds_of(regions)
-
     stats = {"trace_files": 0, "traces_with_hits": 0, "decode_errors": 0, "points_kept": 0,
              "points_not_forward": 0}
     t0 = time.time()
     stream = MultiPartStream(sources)
-    complete = True
+    complete, sampled = True, False
     try:
         buffered = io.BufferedReader(stream, buffer_size=4 << 20)
         with tarfile.open(fileobj=buffered, mode="r|") as tf:
@@ -174,11 +154,57 @@ def ingest_day(
                     log.info("%s: %d traces, %d points kept, %.0f MB read (%.1f MB/s)",
                              day, stats["trace_files"], stats["points_kept"], mb, rate)
                 if max_traces and stats["trace_files"] >= max_traces:
-                    complete = False
+                    complete, sampled = False, True
                     break
     finally:
         rows = writer.close()
         stream.close()
+    return rows, stats, stream.total_read, complete, sampled
+
+
+def ingest_day(
+    day: dt.date,
+    regions: Sequence[Region],
+    out_root: str | Path,
+    *,
+    sources: Sequence[str] | None = None,
+    max_traces: int | None = None,
+    force: bool = False,
+    log_every: int = 25_000,
+    max_decode_error_share: float = MAX_DECODE_ERROR_SHARE,
+) -> dict:
+    """Process one day. Returns the manifest dict.
+
+    sources: part URLs or local paths in order; resolved from adsb.lol when omitted.
+    max_traces: stop after this many trace files (sampling / smoke tests).
+    """
+    out_root = Path(out_root)
+    if is_done(out_root, day, regions) and not force:
+        log.info("%s already ingested; use --force to redo", day)
+        return json.loads(manifest_path(out_root, day).read_text(encoding="utf-8"))
+
+    t0 = time.time()
+    tries = [list(sources)] if sources else candidates(day)
+    tmp_root = out_root / f".tmp-{day.isoformat()}"
+    skipped: list[dict] = []
+    for i, src in enumerate(tries):
+        shutil.rmtree(tmp_root, ignore_errors=True)
+        writer = RegionWriter(tmp_root, day.isoformat())
+        rows, stats, read, complete, sampled = _read_archive(
+            day, src, regions, writer, max_traces, log_every)
+        expected = total_size(src)
+        short = not sampled and bool(expected) and read < MIN_ARCHIVE_SHARE * (expected or 0)
+        if short:
+            log.warning("%s: this copy's archive ends after %.0f%% of its %d bytes (%s); "
+                        "it holds only part of the day", day, 100 * read / (expected or 1),
+                        expected or 0,
+                        src[0].rsplit("/", 2)[-2] if "/" in src[0] else src[0])
+            skipped.append({"sources": src, "bytes_read": read, "bytes": expected})
+            if i + 1 < len(tries):
+                continue
+            complete = False  # every copy is short: keep the last, mark the day incomplete
+        break
+    sources = src
     if stats["decode_errors"] > max_decode_error_share * max(stats["trace_files"], 1):
         log.warning("%s: %d of %d trace files unreadable; day marked incomplete", day,
                     stats["decode_errors"], stats["trace_files"])
@@ -189,7 +215,9 @@ def ingest_day(
         "sources": sources,
         "regions": {r.name: [r.lat_min, r.lat_max, r.lon_min, r.lon_max] for r in regions},
         "rows_per_region": rows,
-        "bytes_read": stream.total_read,
+        "bytes_read": read,
+        "bytes_in_copy": expected,
+        "short_copies_skipped": skipped,
         "seconds": round(time.time() - t0, 1),
         "complete_day": complete,
         "code_version": __version__,

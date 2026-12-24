@@ -159,3 +159,10 @@ The nightly job redoes every day published from points/2, newest first, 3-4 a ni
 until it has caught up (about ten nights from 0.2.1) the published days mix both
 formats, and each day's `summary.json` and the index say which it is. Locally, run
 `ingest` again (a day in an older format is not "done") and `cells --force`.
+
+**Which copy of a day is read.** adsb.lol keeps more than one release of a day (`prod-0`,
+`staging-0`, ...) and lists a preferred one, which it can change later. Ingest reads the
+preferred copy first and checks it against its size: a copy whose archive ends before 95%
+of its bytes holds only part of the day (2026-11-16 `staging-0` ends at 55%) and is
+skipped for the next copy. Each day's manifest records the copy read and any skipped
+(`sources`, `short_copies_skipped`).

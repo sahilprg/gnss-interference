@@ -131,3 +131,73 @@ def test_interrupted_ingest_leaves_no_manifest(tmp_path, split_archive, monkeypa
         pass
     # half old, half new on disk: no manifest, so nothing treats the day as done
     assert not manifest_path(out, DAY).exists() and not is_done(out, DAY)
+
+
+def _short_copy(tmp_path, sample_traces):
+    """A copy like adsb.lol's preferred 2026-11-16: a valid archive holding part of the
+    day, followed by bytes that are never part of it."""
+    import gzip
+    import io
+    import tarfile
+
+    buf = io.BytesIO()
+    with tarfile.open(fileobj=buf, mode="w") as tf:
+        tr = sample_traces[0]
+        icao = tr["icao"].lower()
+        data = gzip.compress(json.dumps(tr).encode())
+        ti = tarfile.TarInfo(f"./traces/{icao[-2:]}/trace_full_{icao}.json")
+        ti.size = len(data)
+        tf.addfile(ti, io.BytesIO(data))
+    p = tmp_path / "short.tar"
+    p.write_bytes(buf.getvalue() + b"\x00" * 12_000_000)  # well past the 4 MB read buffer
+    return [str(p)]
+
+
+def test_a_copy_that_holds_only_part_of_the_day_is_skipped(tmp_path, split_archive,
+                                                            sample_traces, monkeypatch):
+    # review of 21 Dec 2026: adsb.lol's preferred copy of 16 Nov ends at 55% of its bytes;
+    # ingest read it as a whole day and the published day was withheld three times
+    from gnssguard.ingest import pipeline
+
+    short = _short_copy(tmp_path, sample_traces)
+    monkeypatch.setattr(pipeline, "candidates", lambda day: [short, split_archive])
+    out = tmp_path / "processed"
+    m = ingest_day(DAY, REGIONS, out, max_decode_error_share=0.5)
+    assert m["sources"] == split_archive and m["complete_day"]
+    assert [s["sources"] for s in m["short_copies_skipped"]] == [short]
+    assert m["short_copies_skipped"][0]["bytes_read"] < 0.95 * m["short_copies_skipped"][0]["bytes"]
+    assert is_done(out, DAY)
+
+
+def test_when_every_copy_is_short_the_day_is_incomplete(tmp_path, sample_traces, monkeypatch):
+    from gnssguard.ingest import pipeline
+
+    short = _short_copy(tmp_path, sample_traces)
+    monkeypatch.setattr(pipeline, "candidates", lambda day: [short])
+    out = tmp_path / "processed"
+    m = ingest_day(DAY, REGIONS, out)
+    assert not m["complete_day"] and not is_done(out, DAY)  # withheld and retried, not published
+
+
+def test_a_sample_run_is_not_mistaken_for_a_short_copy(tmp_path, split_archive, monkeypatch):
+    from gnssguard.ingest import pipeline
+
+    monkeypatch.setattr(pipeline, "candidates", lambda day: [split_archive])
+    m = ingest_day(DAY, REGIONS, tmp_path / "p", max_traces=1)
+    assert m["short_copies_skipped"] == []
+
+
+def test_candidates_preferred_first_then_the_other_copies(monkeypatch):
+    from gnssguard.ingest import releases
+
+    pref = ["https://x/v2026.11.16-planes-readsb-staging-0/a.tar.aa"]
+    prod = ["https://x/v2026.11.16-planes-readsb-prod-0/a.tar.aa"]
+    monkeypatch.setattr(releases, "resolve_day", lambda day, s=None: pref)
+    monkeypatch.setattr(releases, "_probe_all", lambda s, day: [prod, pref])
+    assert releases.candidates(DAY) == [pref, prod]
+    monkeypatch.setattr(releases, "resolve_day", lambda day, s=None: (_ for _ in ()).throw(
+        LookupError("none")))
+    monkeypatch.setattr(releases, "_probe_all", lambda s, day: [])
+    import pytest
+    with pytest.raises(LookupError):
+        releases.candidates(DAY)

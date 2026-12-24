@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.3.1 (21 Dec 2026): a short copy of a day is no longer read as the whole day
+
+* Correction 4: adsb.lol's preferred copy of 2026-11-16 (`staging-0`) holds only 55% of
+  the day; ingest read it as complete, and the day, published fine on 17 Nov, was
+  withheld three times when redone in points/3. Ingest now checks each copy against its
+  size, skips a short one and reads the day's next copy (preferred first, then the other
+  releases); if all are short, the day is marked incomplete. Manifests record skipped
+  copies. Sealed test unaffected (its 16 Nov came from the whole `prod-0` copy); the
+  sampling and scoring code of follow-up test 1 unchanged.
+
 ## 0.3.0 (28 Nov 2026): labels from the rules; follow-up test 1 declared
 
 * The published label is decided by rules, not by the model: the rules' flags; otherwise

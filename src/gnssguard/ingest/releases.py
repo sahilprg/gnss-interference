@@ -61,6 +61,65 @@ def _probe(session: requests.Session, day: dt.date) -> list[str]:
     return []
 
 
+def _probe_all(session: requests.Session, day: dt.date) -> list[list[str]]:
+    """Every release of `day` that exists, one part list per flavor."""
+    tag = day.strftime("%Y.%m.%d")
+    found: list[list[str]] = []
+    for year in (day.year, day.year + 1):
+        for flavor in FLAVORS:
+            parts: list[str] = []
+            for suffix in ("", *(f".a{c}" for c in "abcdefghij")):
+                url = RELEASE_URL.format(year=year, tag=tag, flavor=flavor, suffix=suffix)
+                r = session.head(url, allow_redirects=True, timeout=30)
+                if r.status_code == 200:
+                    parts.append(url)
+                    if suffix == "":
+                        break  # unsplit archive
+                elif suffix not in ("", ".aa"):
+                    break
+            if parts:
+                found.append(parts)
+    return found
+
+
+def candidates(day: dt.date, session: requests.Session | None = None) -> list[list[str]]:
+    """Every copy of `day` to try, in order: adsb.lol's preferred one first, then the other
+    releases of that day. adsb.lol can change its preferred copy after the fact, and one
+    such copy (2026-11-16, staging-0) holds only part of the day, so ingest checks each
+    copy it reads and falls back to the next (ingest/pipeline.py)."""
+    session = session or requests.Session()
+    out: list[list[str]] = []
+    try:
+        out.append(resolve_day(day, session))
+    except LookupError:
+        pass
+    for parts in _probe_all(session, day):
+        if parts not in out:
+            out.append(parts)
+    if not out:
+        raise LookupError(f"no adsb.lol release found for {day}")
+    return out
+
+
+def total_size(parts: list[str], session: requests.Session | None = None) -> int | None:
+    """Bytes in all parts together (HEAD for URLs, the file size for local paths), or
+    None if any size is unknown."""
+    import os
+
+    session = session or requests.Session()
+    total = 0
+    for part in parts:
+        if not part.startswith(("http://", "https://")):
+            total += os.path.getsize(part)
+            continue
+        r = session.head(part, allow_redirects=True, timeout=30)
+        size = r.headers.get("Content-Length")
+        if r.status_code != 200 or size is None:
+            return None
+        total += int(size)
+    return total
+
+
 def resolve_day(day: dt.date, session: requests.Session | None = None) -> list[str]:
     """Return ordered part URLs for `day`, or raise LookupError."""
     session = session or requests.Session()

@@ -31,9 +31,9 @@ identifiers:
 repository-code: "https://github.com/sahilprg/gnss-interference"
 url: "https://sahilprg.github.io/gnss-interference/"
 license: MIT
-version: "0.3.0"
+version: "0.3.1"
 doi: "10.5281/zenodo.24015200"
-date-released: "2026-11-28"
+date-released: "2026-12-21"
 keywords:
   - GNSS
   - GPS jamming
