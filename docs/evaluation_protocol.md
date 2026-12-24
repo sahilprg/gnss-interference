@@ -1507,3 +1507,6 @@ seven regions) and normal copies for the other days. **The follow-up days 1-14 D
 all published with normal aircraft counts in every region (checked before the draw, on
 counts only); five of them come from `staging-0` copies, which the fixed ingest reads
 only if they are whole.
+
+**Archived before the draw:** release 0.3.1, 24 Dec 2026, commit ba16662
+([doi:10.5281/zenodo.25607866](https://doi.org/10.5281/zenodo.25607866)).
