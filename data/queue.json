@@ -419,19 +419,28 @@
   ]
  },
  "2026-12-24": {
-  "attempts": 2,
+  "attempts": 3,
   "points_schema": "points/3",
   "state": "withheld",
-  "updated": "2026-12-26T11:53:58+00:00",
+  "updated": "2026-12-27T11:58:58+00:00",
   "regions_withheld": [
    "punjab"
   ]
  },
  "2026-12-25": {
+  "attempts": 2,
+  "points_schema": "points/3",
+  "state": "withheld",
+  "updated": "2026-12-27T12:01:38+00:00",
+  "regions_withheld": [
+   "punjab"
+  ]
+ },
+ "2026-12-26": {
   "attempts": 1,
   "points_schema": "points/3",
   "state": "withheld",
-  "updated": "2026-12-26T11:47:46+00:00",
+  "updated": "2026-12-27T11:55:38+00:00",
   "regions_withheld": [
    "punjab"
   ]
