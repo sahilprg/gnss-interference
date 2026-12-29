@@ -14,9 +14,9 @@
     28.0,
     41.5
    ],
-   "judged_inside": 571,
-   "share_inside": 0.38,
-   "share_outside": 0.5714,
+   "judged_inside": 569,
+   "share_inside": 0.3989,
+   "share_outside": 0.678,
    "verdict": "not seen"
   },
   {
@@ -31,9 +31,9 @@
     31.5,
     35.0
    ],
-   "judged_inside": 718,
-   "share_inside": 0.0209,
-   "share_outside": 0.0384,
+   "judged_inside": 715,
+   "share_inside": 0.0196,
+   "share_outside": 0.0398,
    "verdict": "not seen"
   },
   {
@@ -48,9 +48,9 @@
     34.6,
     36.7
    ],
-   "judged_inside": 164,
-   "share_inside": 0.0122,
-   "share_outside": 0.0326,
+   "judged_inside": 163,
+   "share_inside": 0.0184,
+   "share_outside": 0.032,
    "verdict": "not seen"
   },
   {
@@ -65,9 +65,9 @@
     19.4,
     22.9
    ],
-   "judged_inside": 38,
+   "judged_inside": 41,
    "share_inside": 1.0,
-   "share_outside": 0.5963,
+   "share_outside": 0.5863,
    "verdict": "seen"
   },
   {
@@ -82,9 +82,9 @@
     27.8,
     28.5
    ],
-   "judged_inside": 13,
+   "judged_inside": 12,
    "share_inside": 1.0,
-   "share_outside": 0.6023,
+   "share_outside": 0.5935,
    "verdict": "seen"
   }
  ],
