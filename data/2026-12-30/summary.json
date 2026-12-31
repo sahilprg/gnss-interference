@@ -1,0 +1,367 @@
+{
+ "schema": "gnssguard-public/1",
+ "date": "2026-12-30",
+ "generated_at": "2026-12-31T13:17:01+00:00",
+ "published": true,
+ "day_reasons": [],
+ "needs_review": [],
+ "model": {
+  "train_dates": [
+   "2026-09-29",
+   "2026-10-24"
+  ],
+  "versions": {
+   "python": "3.12.2",
+   "os": "Windows",
+   "gnssguard": "0.1.0",
+   "lightgbm": "4.7.0",
+   "numpy": "2.5.4",
+   "pandas": "3.1.0",
+   "pyarrow": "26.0.0",
+   "scipy": "1.18.1"
+  },
+  "hash": "81062b5eb365",
+  "label_threshold": 0.5,
+  "score_meaning": "p_jamming and p_spoofing are model scores, calibrated (isotonic) against the system's own training labels (weak rules and simulated attacks) on its validation day: of cells scored 0.8, about 8 in 10 carried those labels in testing. They are not validated probabilities of real interference. In practice almost every cell scores below 0.1 or above 0.9; on hand-labeled cells, scores of 0.9 or more were interference 97% of the time and scores below 0.1 were 7% of the time (a third of the time over the Black Sea). These scores and model_label are an experimental layer: since 0.3.0 the published label is decided by label_rule, not by the model (on the sealed test the model found 56% of interference, a simple integrity rule 74%).",
+  "reviewed_score_bands": {
+   "source": "calibration set 1: 150 hand-reviewed cells, 15-21 Sep 2026 (docs/evaluation_protocol.md)",
+   "bands": [
+    {
+     "score_from": 0.0,
+     "score_to": 0.1,
+     "band": "below 0.1",
+     "cells": 31,
+     "unsure": 9,
+     "interference_share": 0.097,
+     "ci95": [
+      0.033,
+      0.249
+     ],
+     "population_share": 0.035,
+     "population_ci95": [
+      0.0,
+      0.09
+     ],
+     "if_unsure_normal": 0.031,
+     "if_unsure_interference": 0.153,
+     "cells_represented": 39329
+    },
+    {
+     "score_from": 0.1,
+     "score_to": 0.9,
+     "band": "0.1 to 0.9",
+     "cells": 53,
+     "unsure": 17,
+     "interference_share": 0.604,
+     "ci95": [
+      0.469,
+      0.724
+     ],
+     "population_share": 0.581,
+     "population_ci95": [
+      0.435,
+      0.86
+     ],
+     "if_unsure_normal": 0.428,
+     "if_unsure_interference": 0.692,
+     "cells_represented": 92
+    },
+    {
+     "score_from": 0.9,
+     "score_to": 1.0,
+     "band": "0.9 or more",
+     "cells": 37,
+     "unsure": 3,
+     "interference_share": 0.919,
+     "ci95": [
+      0.787,
+      0.972
+     ],
+     "population_share": 0.986,
+     "population_ci95": [
+      0.953,
+      1.0
+     ],
+     "if_unsure_normal": 0.969,
+     "if_unsure_interference": 0.986,
+     "cells_represented": 8459
+    }
+   ],
+   "meaning": "Share of hand-reviewed cells in each score band that the reviewer called interference (jamming, spoofing or both).",
+   "population_meaning": "population_share: the same, weighted to all judged cells of the calibration days by band and region-day; its interval resamples whole region-days. if_unsure_*: the weighted share if the cells marked unsure had all been normal or all interference."
+  },
+  "card": "https://github.com/sahilprg/gnss-interference/blob/main/docs/model_card.md"
+ },
+ "config": {
+  "code_version": "0.3.1",
+  "schema": "gnssguard-public/1",
+  "regions": [
+   "baltic",
+   "black_sea",
+   "central_europe",
+   "east_med",
+   "punjab"
+  ],
+  "cell_deg": 1.0,
+  "window_min": 15,
+  "min_aircraft": 3,
+  "label_threshold": 0.5,
+  "label_rule": "rules (label model); otherwise jamming if at least 25% of usable aircraft report degraded NIC; otherwise 'possible' where the rules give no verdict (in practice one degraded aircraft of 5-9: with 3 or 4 aircraft one is already 25%); otherwise normal. Cells with 1-2 aircraft: the model's flags. The model's own label is published as model_label.",
+  "nic_flag_share": 0.25,
+  "points_schema": "points/3",
+  "region_boxes": {
+   "baltic": [
+    53.0,
+    60.5,
+    18.0,
+    28.5
+   ],
+   "black_sea": [
+    41.0,
+    46.5,
+    28.0,
+    41.5
+   ],
+   "central_europe": [
+    47.5,
+    51.5,
+    7.0,
+    13.0
+   ],
+   "east_med": [
+    31.0,
+    36.5,
+    31.5,
+    37.5
+   ],
+   "punjab": [
+    29.0,
+    33.5,
+    72.0,
+    76.5
+   ]
+  },
+  "features_hash": "1cd812bebb9c",
+  "hash": "98de4dcb8b17",
+  "commit": "1a4295d3e99484712ddbe6d72e07255dd875fd63",
+  "dirty": false,
+  "constraints_hash": "c47bcb34336d"
+ },
+ "regions": {
+  "baltic": {
+   "aircraft": 669,
+   "judged_cells": 1461,
+   "hourly_cells": [
+    43,
+    13,
+    17,
+    46,
+    142,
+    152,
+    192,
+    186,
+    180,
+    206,
+    220,
+    241,
+    263,
+    240,
+    240,
+    229,
+    207,
+    200,
+    189,
+    217,
+    182,
+    139,
+    98,
+    72
+   ],
+   "low_coverage_cells": 2453,
+   "sparse_flagged_cells": 352,
+   "possible_cells": 1,
+   "flagged_share": 0.5154,
+   "jamming_share": 0.5154,
+   "spoofing_share": 0.0041,
+   "rule_disagreement": 0.0,
+   "status": "published",
+   "reasons": [],
+   "notes": [],
+   "review": []
+  },
+  "east_med": {
+   "aircraft": 979,
+   "judged_cells": 1788,
+   "hourly_cells": [
+    117,
+    124,
+    122,
+    104,
+    122,
+    128,
+    132,
+    137,
+    142,
+    126,
+    128,
+    140,
+    142,
+    141,
+    138,
+    147,
+    137,
+    145,
+    143,
+    134,
+    116,
+    113,
+    107,
+    112
+   ],
+   "low_coverage_cells": 1309,
+   "sparse_flagged_cells": 0,
+   "possible_cells": 1,
+   "flagged_share": 0.0296,
+   "jamming_share": 0.028,
+   "spoofing_share": 0.0028,
+   "rule_disagreement": 0.0,
+   "status": "published",
+   "reasons": [],
+   "notes": [],
+   "review": []
+  },
+  "black_sea": {
+   "aircraft": 1458,
+   "judged_cells": 733,
+   "hourly_cells": [
+    52,
+    35,
+    70,
+    63,
+    61,
+    57,
+    71,
+    60,
+    69,
+    62,
+    62,
+    57,
+    59,
+    72,
+    89,
+    66,
+    69,
+    43,
+    55,
+    49,
+    50,
+    44,
+    57,
+    55
+   ],
+   "low_coverage_cells": 694,
+   "sparse_flagged_cells": 8,
+   "possible_cells": 2,
+   "flagged_share": 0.3602,
+   "jamming_share": 0.3574,
+   "spoofing_share": 0.0109,
+   "rule_disagreement": 0.0014,
+   "status": "published",
+   "reasons": [],
+   "notes": [],
+   "review": []
+  },
+  "punjab": {
+   "aircraft": 0,
+   "judged_cells": 0,
+   "hourly_cells": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "low_coverage_cells": 0,
+   "sparse_flagged_cells": 0,
+   "possible_cells": 0,
+   "flagged_share": 0.0,
+   "jamming_share": 0.0,
+   "spoofing_share": 0.0,
+   "rule_disagreement": null,
+   "status": "withheld",
+   "reasons": [
+    "low aircraft: 0 vs a recent median of 307",
+    "low judged cells: 0 vs a recent median of 311",
+    "no aircraft"
+   ],
+   "notes": [],
+   "review": []
+  },
+  "central_europe": {
+   "aircraft": 3726,
+   "judged_cells": 2496,
+   "hourly_cells": [
+    108,
+    84,
+    98,
+    115,
+    112,
+    117,
+    120,
+    120,
+    120,
+    120,
+    120,
+    120,
+    120,
+    120,
+    120,
+    120,
+    120,
+    120,
+    120,
+    120,
+    120,
+    120,
+    120,
+    111
+   ],
+   "low_coverage_cells": 289,
+   "sparse_flagged_cells": 0,
+   "possible_cells": 6,
+   "flagged_share": 0.006,
+   "jamming_share": 0.0056,
+   "spoofing_share": 0.0004,
+   "rule_disagreement": 0.0,
+   "status": "published",
+   "reasons": [],
+   "notes": [],
+   "review": []
+  }
+ },
+ "incidents": 47,
+ "outside_reports": {
+  "checked": 5,
+  "seen": 2
+ },
+ "notice": "Research output. Not for navigation, flight planning or any operational decision. Not an attribution of interference to any party."
+}
