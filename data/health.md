@@ -1,9 +1,9 @@
-Data: **fresh** (newest published day 2026-12-30, 1 days before 2026-12-31; 2 days waiting)
+Data: **fresh** (newest published day 2026-12-30, 2 days before 2027-01-01; 2 days waiting)
 
 Model: **retrain_recommended** after 2026-12-30
 
-- the model's newest training day (2026-10-24) is 68 days before today (limit 45)
-- calm central_europe flagged 1.69% of judged cells on average over 7 days (limit 1.5%)
+- the model's newest training day (2026-10-24) is 69 days before today (limit 45)
+- calm central_europe flagged 1.67% of judged cells on average over 7 days (limit 1.5%)
 
 Processing: **attention**
 - 2026-12-21: given up after 3 attempts (withheld; ['punjab'])
@@ -14,5 +14,6 @@ Processing: **attention**
 - 2026-12-26: given up after 3 attempts (withheld; ['punjab'])
 - 2026-12-27: given up after 3 attempts (withheld; ['punjab'])
 - 2026-12-28: given up after 3 attempts (withheld; ['punjab'])
+- 2026-12-29: given up after 3 attempts (withheld; ['punjab'])
 
 How to retrain: docs/product.md, section "Retraining".

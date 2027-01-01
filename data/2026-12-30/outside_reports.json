@@ -14,9 +14,9 @@
     28.0,
     41.5
    ],
-   "judged_inside": 651,
-   "share_inside": 0.3287,
-   "share_outside": 0.625,
+   "judged_inside": 655,
+   "share_inside": 0.3511,
+   "share_outside": 0.5802,
    "verdict": "not seen"
   },
   {
@@ -33,7 +33,7 @@
    ],
    "judged_inside": 769,
    "share_inside": 0.0286,
-   "share_outside": 0.0305,
+   "share_outside": 0.0325,
    "verdict": "not seen"
   },
   {
@@ -48,9 +48,9 @@
     34.6,
     36.7
    ],
-   "judged_inside": 218,
-   "share_inside": 0.0183,
-   "share_outside": 0.0312,
+   "judged_inside": 220,
+   "share_inside": 0.0182,
+   "share_outside": 0.0326,
    "verdict": "not seen"
   },
   {
@@ -67,7 +67,7 @@
    ],
    "judged_inside": 34,
    "share_inside": 1.0,
-   "share_outside": 0.5042,
+   "share_outside": 0.5017,
    "verdict": "seen"
   },
   {
@@ -82,10 +82,10 @@
     27.8,
     28.5
    ],
-   "judged_inside": 10,
+   "judged_inside": 9,
    "share_inside": 1.0,
-   "share_outside": 0.5124,
-   "verdict": "seen"
+   "share_outside": 0.5103,
+   "verdict": "too few cells"
   }
  ],
  "notice": "Outside reports are coarse: NOTAMs and bulletins cover large areas for months, and boxes are approximate. 'seen' means the map flags a larger share of judged cells inside the box than in the rest of the region that day; it is a consistency check, not a confirmation."

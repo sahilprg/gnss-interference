@@ -464,21 +464,28 @@
   ]
  },
  "2026-12-29": {
-  "attempts": 2,
+  "attempts": 3,
   "points_schema": "points/3",
   "state": "withheld",
-  "updated": "2026-12-31T13:25:38+00:00",
+  "updated": "2027-01-01T13:48:29+00:00",
   "regions_withheld": [
    "punjab"
   ]
  },
  "2026-12-30": {
-  "attempts": 1,
+  "attempts": 2,
   "points_schema": "points/3",
   "state": "withheld",
-  "updated": "2026-12-31T13:17:01+00:00",
+  "updated": "2027-01-01T13:52:13+00:00",
   "regions_withheld": [
    "punjab"
   ]
+ },
+ "2026-12-31": {
+  "attempts": 0,
+  "points_schema": "points/3",
+  "state": "unavailable",
+  "updated": "2027-01-01T13:44:43+00:00",
+  "last_error": "no adsb.lol release found for 2026-12-31"
  }
 }
