@@ -3,20 +3,20 @@
  "freshness": {
   "status": "fresh",
   "newest_published_day": "2026-12-30",
-  "days_behind": 2,
+  "days_behind": 3,
   "backlog_days": 2,
   "limit_days": 3
  },
- "checked_on": "2027-01-01",
- "generated_utc": "2027-01-01T13:52:14+00:00",
+ "checked_on": "2027-01-02",
+ "generated_utc": "2027-01-02T12:25:07+00:00",
  "checked_through": "2026-12-30",
  "reasons": [
-  "the model's newest training day (2026-10-24) is 69 days before today (limit 45)",
+  "the model's newest training day (2026-10-24) is 70 days before today (limit 45)",
   "calm central_europe flagged 1.67% of judged cells on average over 7 days (limit 1.5%)"
  ],
  "notes": [],
  "signals": {
-  "model_age_days": 69,
+  "model_age_days": 70,
   "control_flagged_share_7d": 0.0167,
   "baltic_rule_disagreement_7d": 0.0,
   "baltic_coverage_ratio": 0.97,
@@ -95,6 +95,14 @@
     ]
    },
    "2026-12-29": {
+    "state": "withheld",
+    "attempts": 3,
+    "last_error": null,
+    "regions_withheld": [
+     "punjab"
+    ]
+   },
+   "2026-12-30": {
     "state": "withheld",
     "attempts": 3,
     "last_error": null,
